@@ -38,12 +38,3 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 
 ## Know More
-
-Tri-Chandra Research Group: Innovate, Learn, Share. Join us in exploring new horizons through collaborative research. [TC-Research Group](https://www.facebook.com/TriChandraResearchGroup)
-
-Visit TC-Research Group Social Media Links:
-- [Follow on Facebook](https://www.facebook.com/TriChandraResearchGroup)
-- [Follow on LinkedIn](https://www.linkedin.com/company/tcresearchgroup)
-- [Follow on WhatsApp](https://whatsapp.com/channel/0029VafGv4e5K3zbbFNfl42s)
-- [Subscribe on YouTube (SciTech Nepal)](https://www.youtube.com/@SciTechNepal?sub_confirmation=1)
-- [Subscribe on YouTube](https://www.youtube.com/@Tri-ChandraResearchGroup?sub_confirmation=1)
